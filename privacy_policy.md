@@ -1,6 +1,6 @@
 # Universal NVH for Android — 개인정보처리방침 / Privacy Policy
 
-시행일 / Effective: 2026-12-05 — 웹페이지판: `privacy_policy.html` (이 파일을 공개 URL에 올리고 Play Console에 그 주소를 입력)
+시행일 / Effective: 2026-12-05
 
 ## 한국어
 
