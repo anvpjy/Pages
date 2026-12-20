@@ -1,6 +1,6 @@
 # Universal NVH for Android — 개인정보처리방침 / Privacy Policy
 
-시행일 / Effective: (초안 · draft — 게시하는 날짜로 바꿈 / set to the date of publishing)
+시행일 / Effective: 2026-12-20
 
 ## 한국어
 
@@ -22,7 +22,7 @@ Universal NVH for Android(이하 "앱")는 개인 개발자 Jinyoung (Gabriel) P
    - 앱 폴더의 파일은 Android 클라우드 백업에 포함되지 않습니다. 공유 폴더는 사용자가 쓰는 다른 백업 · 동기화 앱이 복사할 수 있습니다.
 5. **아동** — 앱은 아동을 대상으로 하지 않습니다.
 6. **문의** — anvpjy@gmail.com (Google Play 앱 페이지의 개발자 연락처와 같음)
-7. **변경** — 이 방침이 바뀌면 이 페이지와 시행일을 고칩니다. 이번 개정(초안): 실제 동작에 맞게 위치 기록, 저장 폴더, 앱을 삭제한 뒤 남는 파일, 배경 지도와 공유로 전달되는 내용의 설명을 고쳤습니다. 이전 시행일: 2026-12-05.
+7. **변경** — 이 방침이 바뀌면 이 페이지와 시행일을 고칩니다. 이번 개정: 실제 동작에 맞게 위치 기록, 저장 폴더, 앱을 삭제한 뒤 남는 파일, 배경 지도와 공유로 전달되는 내용의 설명을 고쳤습니다. 이전 시행일: 2026-12-05.
 
 ## English
 
@@ -44,4 +44,4 @@ Universal NVH for Android ("the app") is a free noise and vibration measurement 
    - The app folder is not included in Android cloud backups. The shared folder may be copied by other backup or sync apps you use.
 5. **Children** — the app is not directed at children.
 6. **Contact** — anvpjy@gmail.com (also the developer contact on the app's Google Play page).
-7. **Changes** — if this policy changes, this page and its effective date are updated. This revision (draft): the descriptions of location recording, storage folders, files that stay after uninstalling, and what the background map and Share pass on were corrected to match what the app does. Previous effective date: 2026-12-05.
+7. **Changes** — if this policy changes, this page and its effective date are updated. This revision: the descriptions of location recording, storage folders, files that stay after uninstalling, and what the background map and Share pass on were corrected to match what the app does. Previous effective date: 2026-12-05.
