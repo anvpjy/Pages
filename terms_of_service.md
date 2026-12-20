@@ -1,6 +1,6 @@
 # Universal NVH for Android — 이용약관 / Terms of Service
 
-시행일 / Effective: (초안 · draft — 게시하는 날짜로 바꿈 / set to the date of publishing; 이전 · previous: 2026-12-07)
+시행일 / Effective: 2026-12-20 (이전 · previous: 2026-12-07)
 
 ## 한국어
 
